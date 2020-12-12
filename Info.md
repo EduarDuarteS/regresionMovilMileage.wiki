@@ -6,6 +6,9 @@ com.evancharlton.mileageVersion
 **3.1.1Developer**
 Evan CharltonRelease 
 
+![imagen mileage](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/assets/img/mileage.JPG)
+
+
 **Date**
 05-18-2012
 
