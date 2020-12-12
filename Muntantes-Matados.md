@@ -2,7 +2,7 @@
 
 |Mutante  | Estado  | APK   |
 |---|---|---|
-| Mutante_1 | _**Matado **_| https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant1  | 
+| Mutante_1 | _**Matado**_| https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant1  | 
 | Mutante_2 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant2 |
 | Mutante_3 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3 |
 | Mutante_4 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant4 |
@@ -3754,4 +3754,4 @@
 | Mutante_3750 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3750 |
 | Mutante_3751 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3751 |
 | Mutante_3752 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3752 |
-| Mutante_3753 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileag
+| Mutante_3753 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.
