@@ -1,3 +1,6 @@
+# Log completo
+[log completo Autogenerado](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/ejecucionAll.txt)
+
 # Log Ejecución automática de Monkeys
 
  ///////////////////////////////////////////////////////////////// 
