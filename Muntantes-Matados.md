@@ -1,5 +1,9 @@
 # Mutantes Matados
 
+Se corrieron los monkeys dejando un log automatico para ver el estado de los que lograban matar, para ver el [Log Generado](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/1426091421426.txt)
+
+
+
 |Mutante  | Estado  | APK   |
 |---|---|---|
 | Mutante1 | Alive | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant1 |
@@ -3750,8 +3754,4 @@
 | Mutante_3746 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3746 |
 | Mutante_3747 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3747 |
 | Mutante_3748 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3748 |
-| Mutante_3749 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3749 |
-| Mutante_3750 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3750 |
-| Mutante_3751 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3751 |
-| Mutante_3752 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3752 |
-| Mutante_3753 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.
+| Mutante_3749 | Viv
