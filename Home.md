@@ -8,6 +8,9 @@ En este espacio se va dar el detalle del parcial dos practico que se desarrollo 
 
 3. Puedes consultar la [estrategia de pruebas](https://github.com/EduarDuarteS/regresionMovilMileage/wiki/EstrategiaPruebas)
 
+4. [VRT](https://github.com/EduarDuarteS/regresionMovilMileage/wiki/VRT)
+
+5. [Usabilidad](https://github.com/EduarDuarteS/regresionMovilMileage/wiki/Usabilidad)
 
 ## Examen 2 de Pruebas automáticas Miso4208 
 
