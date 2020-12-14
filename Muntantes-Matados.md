@@ -3752,6 +3752,3 @@ Se corrieron los monkeys dejando un log automatico para ver el estado de los que
 | Mutante_3744 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3744 |
 | Mutante_3745 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3745 |
 | Mutante_3746 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3746 |
-| Mutante_3747 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3747 |
-| Mutante_3748 | Vivo | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant3748 |
-| Mutante_3749 | Viv
