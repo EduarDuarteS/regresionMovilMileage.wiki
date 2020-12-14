@@ -4,12 +4,11 @@
 ## 1. Defecto en mutante 1
 
 **Descripción del caso de pruebas que reproduce el defecto:**
-durante la navegación por la app al ingresar a la pestaña 
+durante la navegación por la app al ingresar a la tercera pestaña "statistics" (estadísticas), inmediatamente se da click para navegar a esta pestaña se genera el error deteniendo la ejecución de la aplicación por un nullpointer execption
 
-![evidencia1](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/evidencia1.JPG)
-
-[screen_kill_mutante1.png](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/screen_kill_mutante1.png)
-[evidencia2.JPG](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/evidencia2.JPG)
+* ![evidencia1](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/evidencia1.JPG)
+* [screen_kill_mutante1.png](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/screen_kill_mutante1.png)
+* [evidencia2.JPG](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/evidencia2.JPG)
 
 
 
@@ -18,7 +17,22 @@ el defecto se encontró en el apk del [Mutante 1](https://github.com/EduarDuarte
 
 **Script o código que reproduce el defecto:**
 Se detecto el error corriendo los monkeys del adb con la semilla 1426091421426
-al dar click en la 
+
+`
+https://github.com/EduarDuarteS/regresionMovilMileage/blob/master/firmar/ejecMonkeys.sh
+`
+
+_Script_ 
+```
+if ./adb shell monkey -s $SEED -p com.evancharlton.mileage -v 10000 > $pathLog ; then
+        echo "| Mutante$i | Alive | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant$i |" >> C:/Desarrollos/Testing/regresionMovilMileage/monkeys/$SEED.txt
+    else
+        # Capturar imagen 
+        pathScreen="C:/Desarrollos/Testing/regresionMovilMileage/monkeys/mutante$i/screen_kill_mutante$i.png"
+        ./adb exec-out screencap -p > $pathScreen
+        echo "| Mutante$i | Killed | https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant$i |" >> C:/Desarrollos/Testing/regresionMovilMileage/monkeys/$SEED.txt
+    fi
+```
 
 
 **Descripción del error:**
