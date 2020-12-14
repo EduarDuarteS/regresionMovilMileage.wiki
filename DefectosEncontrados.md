@@ -76,9 +76,7 @@ if ./adb shell monkey -s $SEED -p com.evancharlton.mileage -v 10000 > $pathLog ;
 
 
 **Descripción del error:**
-Se genera un null pointer exception al invocar la tercera pestaña (estadisticas) java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.ListView.setAdapter
-
-[log_Seed_1426091421426.txt](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante2/log_Seed_1426091421426.txt)
+Se genera un null pointer exception para detalle ver [log_Seed_1426091421426.txt](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante2/log_Seed_1426091421426.txt)
 
 ## 3. Defecto en mutante 5 
 
@@ -198,7 +196,7 @@ if ./adb shell monkey -s $SEED -p com.evancharlton.mileage -v 10000 > $pathLog ;
 
 
 **Descripción del error:**
-Se genera un null pointer exception al invocar la tercera pestaña (estadisticas) java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.ListView.setAdapter
+Se genera un NullPointerException al intentar llamar el metodo android.widget.ListView.setAdapte
 
 ```
 // java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.VehicleStatisticsActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.ListView.setAdapter(android.widget.ListAdapter)' on a null object reference
