@@ -3,19 +3,19 @@
 
 ## 1. Defecto en mutante 1
 
-Descripción del caso de pruebas que reproduce el defecto:
+**Descripción del caso de pruebas que reproduce el defecto:**
 durante la navegación por la app al ingresar a la pestaña 
 
 
-APK en el que se encontró un defecto:
+**APK en el que se encontró un defecto:**
 el defecto se encontró en el apk del [Mutante 1](https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant1)
 
-Script o código que reproduce el defecto:
+**Script o código que reproduce el defecto:**
 Se detecto el error corriendo los monkeys del adb con la semilla 1426091421426
 al dar click en la 
 
 
-Descripción del error:
+**Descripción del error:**
 Se genera un null pointer exception que 
 (ej, null pointer exception, timeout, texto inválido, etc.)
 
@@ -52,14 +52,15 @@ Se genera un null pointer exception que
 
 ## 2. Defecto 
 
-Descripción del caso de pruebas que reproduce el defecto:
+**Descripción del caso de pruebas que reproduce el defecto:**
 
-APK en el que se encontró un defecto:
+**APK en el que se encontró un defecto:**
+el defecto se encontró en el apk del [Mutante 2](https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/mutantes/com.evancharlton.mileage-mutant2)
 
-Script o código que reproduce el defecto:
- (detallando la herramienta/tecnología usada)
+**Script o código que reproduce el defecto:**
 
-Descripción del error:
-(ej, null pointer exception, timeout, texto inválido, etc.)
+
+**Descripción del error:**
+
 
 
