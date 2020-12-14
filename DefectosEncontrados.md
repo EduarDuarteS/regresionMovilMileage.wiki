@@ -7,8 +7,10 @@
 durante la navegación por la app al ingresar a la pestaña 
 
 ![evidencia1](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/evidencia1.JPG)
-![evidencia2](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/evidencia2.JPG)
-![screen_kill_mutante1.png](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/screen_kill_mutante1.png)
+
+[screen_kill_mutante1.png](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/screen_kill_mutante1.png)
+[evidencia2.JPG](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/mutante1/evidencia2.JPG)
+
 
 
 **APK en el que se encontró un defecto:**
