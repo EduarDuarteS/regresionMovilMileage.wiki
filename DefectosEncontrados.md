@@ -365,4 +365,16 @@ Se genera un NullPointerException al utilizar el checkBox esto sucedió en el ev
 ```
 
 
+## 7. Demás mutantes matados
 
+se lograron ejecutar pruebas sobre 1295 de los mutantes, en los cuales se lograron matar gran cantidad de los mutantes. aunque el script fue realizado para correr 6 veces con cada uno de los mutantes con seis semillas diferentes, la meta no se logró abarcar con el tiempo consumido por la maquina para ello, la ejecución de lo 1295 tomo 12 horas, nos dimos cuenta que mutantes que sobrevivían a una semilla no siempre sobrevivían a otra.
+
+# Revisar los logs de los demás mutantes 
+
+1. Se encuentra el detalle de los [Mutantes Matados en la Wiki](https://github.com/EduarDuarteS/regresionMovilMileage/wiki/Muntantes-Matados) y tambien podemos encontrar el [reporte autogenerado por el Script](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/monkeys/1426091421426.txt)
+
+2. Se puede navegar a github al proyecto regresionMovilMileage y buscar la carpeta [Monkeys ](https://github.com/EduarDuarteS/regresionMovilMileage/tree/master/monkeys) donde se encuentran los resultados de cada uno de los monkeys ejecutados, allí se encuentran las imagenes capturadas, log de la ejecución y demás información útil sobre la ejecución del monkey
+
+3. El log general sobre la ejecución global de los monkeys se puede revisar mirando [log General](https://raw.githubusercontent.com/EduarDuarteS/regresionMovilMileage/master/ejecucionAll.txt)
+
+4. Estos monkeys se ejecutaron automáticamente con un script y se puede conocer más el detalle de este [aquí ejecMonkeys.sh](https://github.com/EduarDuarteS/regresionMovilMileage/blob/master/firmar/ejecMonkeys.sh)
